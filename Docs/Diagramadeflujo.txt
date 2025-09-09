@@ -1,0 +1,17 @@
+
+		¿Que es un diagrama de flujo?
+
+
+Un diagrama de flujo para desarrollo de software es una representación gráfica que muestra, de manera secuencial y lógica, los pasos, decisiones y procesos que sigue un sistema, un algoritmo o una funcionalidad dentro del desarrollo de un software.
+
+Se construye con símbolos estandarizados (óvalos, rectángulos, rombos, flechas, etc.) que indican actividades, decisiones, inicio, fin y flujo de la información.
+
+¿Para qué sirve?
+
+Visualizar procesos: facilita entender cómo funciona un algoritmo, un módulo o el flujo completo de un sistema.
+
+Comunicar ideas: ayuda a que desarrolladores, analistas y clientes comprendan mejor los procesos del software.
+
+Detectar errores o redundancias antes de programar.
+
+Documentar las fases del desarrollo o la lógica implementada en el código.
